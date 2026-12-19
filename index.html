@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReelDock — Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1c1e26;
+      --muted: #5a6072;
+      --accent: #764ec9;
+      --border: #e5e7ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --card: #191c26;
+        --text: #eceef4;
+        --muted: #a0a6b8;
+        --accent: #a682f2;
+        --border: #2a2f3f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(118, 78, 201, 0.14);
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+    }
+    ul, ol {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      font-weight: 500;
+      font-size: 14px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="badge">iOS App Support</span>
+      <h1>ReelDock</h1>
+      <p class="subtitle">Native iOS client for your self-hosted personal media libraries (Jellyfin, Emby &amp; Amane NAS).<br />面向自托管私有媒体库的原生 iOS 客户端。</p>
+      <div class="links">
+        <a class="btn btn-primary" href="mailto:lianjie1101@gmail.com">Contact Support / 联系支持</a>
+        <a class="btn" href="https://github.com/jjlian197/reeldock-support/issues">Submit an Issue / 问题反馈</a>
+        <a class="btn" href="privacy.html">Privacy Policy / 隐私政策</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Quick Start / 快速入门</h2>
+      <ol>
+        <li><strong>Offline Demo Mode (No Server Required)</strong>: Tap <em>“先体验演示片库”</em> in the welcome guide or <em>“体验演示片库”</em> on the Servers screen to explore posters, seasons/episodes, details, and search immediately.</li>
+        <li><strong>Connect Your Server</strong>: Tap <strong>+</strong> on the Servers screen, choose <strong>Jellyfin</strong>, <strong>Emby</strong>, or <strong>Amane</strong>, and enter your LAN HTTP or HTTPS address. Credentials are exchanged directly with your server and tokens are stored only in the iOS Keychain.</li>
+        <li><strong>Playback</strong>: Stream with the built-in native player (AVPlayer) or hand off playback to installed external players (Infuse, VidHub, VLC, SenPlayer, nPlayer).</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>ReelDock Pro (In-App Purchase)</h2>
+      <p class="muted">Free tier includes 1 server profile, full browsing, search, playback, external player handoff, and offline Demo Mode. ReelDock Pro unlocks unlimited server profiles and the native NAS media organization workflow (preview, conflict check, confirm &amp; task tracking).</p>
+      <ul>
+        <li><strong>Monthly Subscription</strong> — auto-renewable, billed monthly via Apple StoreKit 2</li>
+        <li><strong>Yearly Subscription</strong> — auto-renewable, billed yearly via Apple StoreKit 2</li>
+        <li><strong>Lifetime Unlock</strong> — one-time non-consumable purchase</li>
+      </ul>
+      <p class="muted">Manage or cancel subscriptions anytime in <strong>iOS Settings → Apple Account → Subscriptions</strong>. Use <strong>Restore Purchases (恢复购买)</strong> inside ReelDock to restore past purchases.</p>
+    </section>
+
+    <section class="card">
+      <h2>FAQ / 常见问题</h2>
+      <p><strong>Does ReelDock host or provide movies or TV shows?</strong><br />
+      <span class="muted">No. ReelDock does not host, bundle, or provide any copyrighted media. Users connect strictly to media stored on their own self-hosted servers.</span></p>
+      <p><strong>How do I remove saved server credentials?</strong><br />
+      <span class="muted">On the Servers screen, swipe left on a server (or long-press) and select <strong>Delete</strong> to immediately remove the local profile, Keychain token, and associated cache.</span></p>
+      <p><strong>Unable to connect on a local network?</strong><br />
+      <span class="muted">Confirm Local Network permission is enabled in <strong>iOS Settings → Privacy &amp; Security → Local Network</strong>, and ensure both your device and server share the same network.</span></p>
+    </section>
+
+    <section class="card">
+      <h2>Contact / 联系方式</h2>
+      <ul>
+        <li>Email: <a href="mailto:lianjie1101@gmail.com">lianjie1101@gmail.com</a></li>
+        <li>Issue Tracker: <a href="https://github.com/jjlian197/reeldock-support/issues">github.com/jjlian197/reeldock-support/issues</a></li>
+        <li>Privacy Policy: <a href="privacy.html">https://jjlian197.github.io/reeldock-support/privacy.html</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 Jie Lian · ReelDock
+    </footer>
+  </main>
+</body>
+</html>

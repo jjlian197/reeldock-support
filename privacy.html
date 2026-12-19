@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReelDock — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1c1e26;
+      --muted: #5a6072;
+      --accent: #764ec9;
+      --border: #e5e7ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --card: #191c26;
+        --text: #eceef4;
+        --muted: #a0a6b8;
+        --accent: #a682f2;
+        --border: #2a2f3f;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 40px 20px 64px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px 28px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    h2 { margin-top: 24px; font-size: 18px; }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 24px; text-align: center; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./">← Back to ReelDock Support</a></p>
+    <div class="card">
+      <h1>ReelDock Privacy Policy</h1>
+      <p class="muted">Effective Date: 2026-12-19</p>
+      <p>ReelDock is a client application designed to connect to user-managed personal media servers (such as Jellyfin, Emby, and self-hosted Amane NAS instances).</p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <ul>
+        <li>ReelDock does <strong>not</strong> include third-party advertising SDKs, behavioral analytics, or cross-app tracking.</li>
+        <li>ReelDock does <strong>not</strong> operate relay servers that inspect, collect, or store your media library metadata, watch history, or search queries.</li>
+      </ul>
+
+      <h2>2. Local Storage, Credentials &amp; Retention</h2>
+      <ul>
+        <li>Server profiles (server name, address, server type, username, and user ID) and UI preferences are stored locally on your device using <code>UserDefaults</code>.</li>
+        <li>Passwords entered for Jellyfin or Emby sign-in are used only to authenticate directly with your server and exchange for an access token; ReelDock does <strong>not</strong> persist your raw password. Access tokens and Amane API tokens are stored exclusively in the Apple iOS Keychain (<code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code>).</li>
+        <li>Network requests and artwork fetches are sent directly to the server addresses you configure.</li>
+        <li><strong>Retention &amp; Deletion</strong>: Server profiles and Keychain tokens remain stored locally until you explicitly delete them in ReelDock (swipe left or long-press a server and choose <strong>Delete</strong>), which immediately removes the local profile, Keychain token, and associated WebKit data store. Because iOS Keychain items can persist across uninstalls, please delete saved servers in ReelDock before uninstalling if you wish to erase stored credentials.</li>
+      </ul>
+
+      <h2>3. In-App Purchases</h2>
+      <p>Optional Pro subscriptions and lifetime unlocks are processed directly by Apple StoreKit 2 and the App Store. ReelDock does not collect or receive your payment card or billing details.</p>
+
+      <h2>4. Local Network Access</h2>
+      <p>ReelDock requests Local Network permission (<code>NSLocalNetworkUsageDescription</code>) solely to discover and connect to media servers on your local network.</p>
+
+      <h2>5. Contact &amp; Support</h2>
+      <ul>
+        <li>Email: <a href="mailto:lianjie1101@gmail.com">lianjie1101@gmail.com</a></li>
+        <li>Public Issue Tracker: <a href="https://github.com/jjlian197/reeldock-support/issues">github.com/jjlian197/reeldock-support/issues</a></li>
+      </ul>
+    </div>
+    <footer>© 2026 Jie Lian · ReelDock</footer>
+  </main>
+</body>
+</html>
